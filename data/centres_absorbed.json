@@ -1,0 +1,771 @@
+{
+ "years": [
+  2015,
+  2016,
+  2017,
+  2018,
+  2019,
+  2020,
+  2021,
+  2022,
+  2023,
+  2024,
+  2025
+ ],
+ "need_per_day": {
+  "energy": 2400,
+  "carb": 330.0,
+  "protein": 90.0,
+  "fat": 80.0
+ },
+ "units": {
+  "energy": "kcal/person/day",
+  "carb": "g/person/day",
+  "protein": "g/person/day",
+  "fat": "g/person/day"
+ },
+ "ssr": {
+  "Bandung–Cimahi": {
+   "2015": {
+    "energy": 36.3,
+    "carb": 49.7,
+    "protein": 27.6,
+    "fat": 19.3
+   },
+   "2016": {
+    "energy": 36.4,
+    "carb": 49.8,
+    "protein": 27.7,
+    "fat": 19.5
+   },
+   "2017": {
+    "energy": 36.4,
+    "carb": 49.9,
+    "protein": 27.8,
+    "fat": 19.6
+   },
+   "2018": {
+    "energy": 36.6,
+    "carb": 49.9,
+    "protein": 27.9,
+    "fat": 19.8
+   },
+   "2019": {
+    "energy": 36.7,
+    "carb": 50.0,
+    "protein": 28.1,
+    "fat": 19.9
+   },
+   "2020": {
+    "energy": 36.7,
+    "carb": 50.0,
+    "protein": 28.2,
+    "fat": 19.9
+   },
+   "2021": {
+    "energy": 37.0,
+    "carb": 50.5,
+    "protein": 28.4,
+    "fat": 20.1
+   },
+   "2022": {
+    "energy": 36.9,
+    "carb": 50.4,
+    "protein": 28.3,
+    "fat": 19.9
+   },
+   "2023": {
+    "energy": 36.7,
+    "carb": 50.3,
+    "protein": 28.1,
+    "fat": 19.8
+   },
+   "2024": {
+    "energy": 36.8,
+    "carb": 50.1,
+    "protein": 28.3,
+    "fat": 20.1
+   },
+   "2025": {
+    "energy": 36.5,
+    "carb": 49.7,
+    "protein": 27.9,
+    "fat": 19.8
+   },
+   "avg": {
+    "energy": 36.6,
+    "carb": 50.0,
+    "protein": 28.0,
+    "fat": 19.8
+   }
+  },
+  "Jakarta": {
+   "2015": {
+    "energy": 34.6,
+    "carb": 47.6,
+    "protein": 25.9,
+    "fat": 17.9
+   },
+   "2016": {
+    "energy": 34.7,
+    "carb": 47.7,
+    "protein": 26.0,
+    "fat": 18.1
+   },
+   "2017": {
+    "energy": 34.7,
+    "carb": 47.7,
+    "protein": 26.0,
+    "fat": 18.0
+   },
+   "2018": {
+    "energy": 34.9,
+    "carb": 47.8,
+    "protein": 26.3,
+    "fat": 18.4
+   },
+   "2019": {
+    "energy": 34.9,
+    "carb": 47.9,
+    "protein": 26.3,
+    "fat": 18.4
+   },
+   "2020": {
+    "energy": 35.0,
+    "carb": 47.9,
+    "protein": 26.4,
+    "fat": 18.4
+   },
+   "2021": {
+    "energy": 35.0,
+    "carb": 48.1,
+    "protein": 26.3,
+    "fat": 18.4
+   },
+   "2022": {
+    "energy": 35.1,
+    "carb": 48.0,
+    "protein": 26.4,
+    "fat": 18.5
+   },
+   "2023": {
+    "energy": 34.9,
+    "carb": 48.0,
+    "protein": 26.2,
+    "fat": 18.4
+   },
+   "2024": {
+    "energy": 35.0,
+    "carb": 47.9,
+    "protein": 26.3,
+    "fat": 18.6
+   },
+   "2025": {
+    "energy": 34.8,
+    "carb": 47.6,
+    "protein": 26.1,
+    "fat": 18.5
+   },
+   "avg": {
+    "energy": 34.9,
+    "carb": 47.8,
+    "protein": 26.2,
+    "fat": 18.3
+   }
+  },
+  "Malang–Batu": {
+   "2015": {
+    "energy": 39.2,
+    "carb": 53.6,
+    "protein": 31.5,
+    "fat": 22.6
+   },
+   "2016": {
+    "energy": 39.3,
+    "carb": 53.7,
+    "protein": 31.6,
+    "fat": 22.8
+   },
+   "2017": {
+    "energy": 39.5,
+    "carb": 53.8,
+    "protein": 32.0,
+    "fat": 23.1
+   },
+   "2018": {
+    "energy": 39.5,
+    "carb": 53.6,
+    "protein": 31.9,
+    "fat": 23.1
+   },
+   "2019": {
+    "energy": 39.6,
+    "carb": 53.9,
+    "protein": 32.0,
+    "fat": 23.1
+   },
+   "2020": {
+    "energy": 39.8,
+    "carb": 54.4,
+    "protein": 31.9,
+    "fat": 23.1
+   },
+   "2021": {
+    "energy": 39.7,
+    "carb": 54.4,
+    "protein": 31.7,
+    "fat": 22.8
+   },
+   "2022": {
+    "energy": 39.8,
+    "carb": 54.4,
+    "protein": 32.1,
+    "fat": 22.9
+   },
+   "2023": {
+    "energy": 39.1,
+    "carb": 53.4,
+    "protein": 31.4,
+    "fat": 22.6
+   },
+   "2024": {
+    "energy": 39.2,
+    "carb": 53.4,
+    "protein": 31.5,
+    "fat": 22.9
+   },
+   "2025": {
+    "energy": 39.2,
+    "carb": 53.3,
+    "protein": 31.6,
+    "fat": 23.1
+   },
+   "avg": {
+    "energy": 39.5,
+    "carb": 53.8,
+    "protein": 31.7,
+    "fat": 22.9
+   }
+  },
+  "Semarang": {
+   "2015": {
+    "energy": 37.4,
+    "carb": 50.6,
+    "protein": 29.5,
+    "fat": 21.6
+   },
+   "2016": {
+    "energy": 37.4,
+    "carb": 50.7,
+    "protein": 29.5,
+    "fat": 21.7
+   },
+   "2017": {
+    "energy": 37.4,
+    "carb": 50.7,
+    "protein": 29.5,
+    "fat": 21.6
+   },
+   "2018": {
+    "energy": 37.6,
+    "carb": 50.7,
+    "protein": 30.2,
+    "fat": 21.8
+   },
+   "2019": {
+    "energy": 37.6,
+    "carb": 50.7,
+    "protein": 30.1,
+    "fat": 21.9
+   },
+   "2020": {
+    "energy": 37.8,
+    "carb": 51.0,
+    "protein": 30.4,
+    "fat": 22.1
+   },
+   "2021": {
+    "energy": 38.2,
+    "carb": 51.1,
+    "protein": 30.8,
+    "fat": 22.9
+   },
+   "2022": {
+    "energy": 38.1,
+    "carb": 51.2,
+    "protein": 30.6,
+    "fat": 22.4
+   },
+   "2023": {
+    "energy": 38.0,
+    "carb": 51.2,
+    "protein": 30.1,
+    "fat": 22.9
+   },
+   "2024": {
+    "energy": 38.0,
+    "carb": 51.1,
+    "protein": 30.6,
+    "fat": 23.0
+   },
+   "2025": {
+    "energy": 38.1,
+    "carb": 51.2,
+    "protein": 30.7,
+    "fat": 23.0
+   },
+   "avg": {
+    "energy": 37.8,
+    "carb": 50.9,
+    "protein": 30.2,
+    "fat": 22.3
+   }
+  },
+  "Surabaya": {
+   "2015": {
+    "energy": 39.9,
+    "carb": 51.4,
+    "protein": 35.9,
+    "fat": 28.2
+   },
+   "2016": {
+    "energy": 40.1,
+    "carb": 51.5,
+    "protein": 36.2,
+    "fat": 28.5
+   },
+   "2017": {
+    "energy": 39.7,
+    "carb": 51.7,
+    "protein": 35.7,
+    "fat": 27.2
+   },
+   "2018": {
+    "energy": 39.2,
+    "carb": 51.2,
+    "protein": 35.0,
+    "fat": 26.6
+   },
+   "2019": {
+    "energy": 39.5,
+    "carb": 51.5,
+    "protein": 35.3,
+    "fat": 26.7
+   },
+   "2020": {
+    "energy": 39.4,
+    "carb": 51.7,
+    "protein": 35.0,
+    "fat": 26.4
+   },
+   "2021": {
+    "energy": 39.4,
+    "carb": 51.7,
+    "protein": 35.0,
+    "fat": 26.4
+   },
+   "2022": {
+    "energy": 40.7,
+    "carb": 51.8,
+    "protein": 36.8,
+    "fat": 29.6
+   },
+   "2023": {
+    "energy": 39.0,
+    "carb": 51.5,
+    "protein": 34.5,
+    "fat": 25.7
+   },
+   "2024": {
+    "energy": 40.6,
+    "carb": 51.7,
+    "protein": 37.1,
+    "fat": 29.6
+   },
+   "2025": {
+    "energy": 40.6,
+    "carb": 51.7,
+    "protein": 37.1,
+    "fat": 29.6
+   },
+   "avg": {
+    "energy": 39.8,
+    "carb": 51.6,
+    "protein": 35.8,
+    "fat": 27.7
+   }
+  }
+ },
+ "per_capita": {
+  "Bandung–Cimahi": {
+   "2015": {
+    "energy": 870.3,
+    "carb": 163.9,
+    "protein": 24.9,
+    "fat": 15.4
+   },
+   "2016": {
+    "energy": 872.9,
+    "carb": 164.3,
+    "protein": 24.9,
+    "fat": 15.6
+   },
+   "2017": {
+    "energy": 874.7,
+    "carb": 164.5,
+    "protein": 25.0,
+    "fat": 15.7
+   },
+   "2018": {
+    "energy": 878.4,
+    "carb": 164.7,
+    "protein": 25.1,
+    "fat": 15.9
+   },
+   "2019": {
+    "energy": 880.0,
+    "carb": 165.0,
+    "protein": 25.2,
+    "fat": 16.0
+   },
+   "2020": {
+    "energy": 881.5,
+    "carb": 165.2,
+    "protein": 25.4,
+    "fat": 15.9
+   },
+   "2021": {
+    "energy": 888.5,
+    "carb": 166.8,
+    "protein": 25.6,
+    "fat": 16.1
+   },
+   "2022": {
+    "energy": 884.8,
+    "carb": 166.4,
+    "protein": 25.4,
+    "fat": 15.9
+   },
+   "2023": {
+    "energy": 880.7,
+    "carb": 165.9,
+    "protein": 25.3,
+    "fat": 15.8
+   },
+   "2024": {
+    "energy": 882.3,
+    "carb": 165.3,
+    "protein": 25.4,
+    "fat": 16.1
+   },
+   "2025": {
+    "energy": 874.9,
+    "carb": 163.9,
+    "protein": 25.1,
+    "fat": 15.9
+   },
+   "avg": {
+    "energy": 879.0,
+    "carb": 165.1,
+    "protein": 25.2,
+    "fat": 15.8
+   }
+  },
+  "Jakarta": {
+   "2015": {
+    "energy": 830.5,
+    "carb": 157.1,
+    "protein": 23.3,
+    "fat": 14.4
+   },
+   "2016": {
+    "energy": 832.7,
+    "carb": 157.4,
+    "protein": 23.4,
+    "fat": 14.5
+   },
+   "2017": {
+    "energy": 832.7,
+    "carb": 157.4,
+    "protein": 23.4,
+    "fat": 14.4
+   },
+   "2018": {
+    "energy": 838.0,
+    "carb": 157.7,
+    "protein": 23.7,
+    "fat": 14.8
+   },
+   "2019": {
+    "energy": 838.5,
+    "carb": 158.0,
+    "protein": 23.7,
+    "fat": 14.7
+   },
+   "2020": {
+    "energy": 838.8,
+    "carb": 157.9,
+    "protein": 23.7,
+    "fat": 14.7
+   },
+   "2021": {
+    "energy": 841.3,
+    "carb": 158.6,
+    "protein": 23.7,
+    "fat": 14.8
+   },
+   "2022": {
+    "energy": 841.6,
+    "carb": 158.4,
+    "protein": 23.8,
+    "fat": 14.8
+   },
+   "2023": {
+    "energy": 838.5,
+    "carb": 158.4,
+    "protein": 23.6,
+    "fat": 14.7
+   },
+   "2024": {
+    "energy": 839.2,
+    "carb": 158.0,
+    "protein": 23.7,
+    "fat": 14.9
+   },
+   "2025": {
+    "energy": 835.1,
+    "carb": 157.3,
+    "protein": 23.5,
+    "fat": 14.8
+   },
+   "avg": {
+    "energy": 837.0,
+    "carb": 157.8,
+    "protein": 23.6,
+    "fat": 14.7
+   }
+  },
+  "Malang–Batu": {
+   "2015": {
+    "energy": 941.9,
+    "carb": 177.0,
+    "protein": 28.3,
+    "fat": 18.1
+   },
+   "2016": {
+    "energy": 943.9,
+    "carb": 177.2,
+    "protein": 28.4,
+    "fat": 18.2
+   },
+   "2017": {
+    "energy": 947.5,
+    "carb": 177.4,
+    "protein": 28.8,
+    "fat": 18.5
+   },
+   "2018": {
+    "energy": 947.0,
+    "carb": 177.1,
+    "protein": 28.7,
+    "fat": 18.4
+   },
+   "2019": {
+    "energy": 949.5,
+    "carb": 177.7,
+    "protein": 28.8,
+    "fat": 18.4
+   },
+   "2020": {
+    "energy": 954.9,
+    "carb": 179.4,
+    "protein": 28.7,
+    "fat": 18.4
+   },
+   "2021": {
+    "energy": 953.5,
+    "carb": 179.3,
+    "protein": 28.5,
+    "fat": 18.2
+   },
+   "2022": {
+    "energy": 956.3,
+    "carb": 179.6,
+    "protein": 28.9,
+    "fat": 18.3
+   },
+   "2023": {
+    "energy": 938.1,
+    "carb": 176.2,
+    "protein": 28.3,
+    "fat": 18.1
+   },
+   "2024": {
+    "energy": 941.9,
+    "carb": 176.3,
+    "protein": 28.4,
+    "fat": 18.4
+   },
+   "2025": {
+    "energy": 941.1,
+    "carb": 176.0,
+    "protein": 28.4,
+    "fat": 18.4
+   },
+   "avg": {
+    "energy": 946.8,
+    "carb": 177.6,
+    "protein": 28.6,
+    "fat": 18.3
+   }
+  },
+  "Semarang": {
+   "2015": {
+    "energy": 897.0,
+    "carb": 167.1,
+    "protein": 26.6,
+    "fat": 17.3
+   },
+   "2016": {
+    "energy": 898.5,
+    "carb": 167.4,
+    "protein": 26.6,
+    "fat": 17.4
+   },
+   "2017": {
+    "energy": 897.3,
+    "carb": 167.4,
+    "protein": 26.5,
+    "fat": 17.3
+   },
+   "2018": {
+    "energy": 902.5,
+    "carb": 167.4,
+    "protein": 27.2,
+    "fat": 17.5
+   },
+   "2019": {
+    "energy": 901.4,
+    "carb": 167.4,
+    "protein": 27.0,
+    "fat": 17.5
+   },
+   "2020": {
+    "energy": 908.0,
+    "carb": 168.3,
+    "protein": 27.4,
+    "fat": 17.7
+   },
+   "2021": {
+    "energy": 915.8,
+    "carb": 168.8,
+    "protein": 27.7,
+    "fat": 18.4
+   },
+   "2022": {
+    "energy": 914.3,
+    "carb": 169.1,
+    "protein": 27.6,
+    "fat": 17.9
+   },
+   "2023": {
+    "energy": 911.2,
+    "carb": 168.8,
+    "protein": 27.1,
+    "fat": 18.4
+   },
+   "2024": {
+    "energy": 912.3,
+    "carb": 168.7,
+    "protein": 27.6,
+    "fat": 18.4
+   },
+   "2025": {
+    "energy": 914.0,
+    "carb": 168.8,
+    "protein": 27.6,
+    "fat": 18.4
+   },
+   "avg": {
+    "energy": 906.5,
+    "carb": 168.1,
+    "protein": 27.1,
+    "fat": 17.8
+   }
+  },
+  "Surabaya": {
+   "2015": {
+    "energy": 957.9,
+    "carb": 169.5,
+    "protein": 32.3,
+    "fat": 22.6
+   },
+   "2016": {
+    "energy": 961.7,
+    "carb": 169.9,
+    "protein": 32.6,
+    "fat": 22.8
+   },
+   "2017": {
+    "energy": 952.4,
+    "carb": 170.5,
+    "protein": 32.1,
+    "fat": 21.8
+   },
+   "2018": {
+    "energy": 941.3,
+    "carb": 169.1,
+    "protein": 31.5,
+    "fat": 21.2
+   },
+   "2019": {
+    "energy": 947.1,
+    "carb": 170.0,
+    "protein": 31.8,
+    "fat": 21.3
+   },
+   "2020": {
+    "energy": 946.0,
+    "carb": 170.5,
+    "protein": 31.5,
+    "fat": 21.2
+   },
+   "2021": {
+    "energy": 946.6,
+    "carb": 170.6,
+    "protein": 31.5,
+    "fat": 21.2
+   },
+   "2022": {
+    "energy": 976.8,
+    "carb": 170.8,
+    "protein": 33.1,
+    "fat": 23.6
+   },
+   "2023": {
+    "energy": 935.5,
+    "carb": 169.9,
+    "protein": 31.0,
+    "fat": 20.6
+   },
+   "2024": {
+    "energy": 975.0,
+    "carb": 170.7,
+    "protein": 33.4,
+    "fat": 23.7
+   },
+   "2025": {
+    "energy": 974.5,
+    "carb": 170.6,
+    "protein": 33.4,
+    "fat": 23.7
+   },
+   "avg": {
+    "energy": 955.9,
+    "carb": 170.2,
+    "protein": 32.2,
+    "fat": 22.1
+   }
+  }
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "Whole grains": [
+  "Rice",
+  "Corn"
+ ],
+ "Beef, pork, or lamb": [
+  "Pork/Pig Meat",
+  "Sheep/Mutton Meat",
+  "Goat Meat",
+  "Buffalo Meat",
+  "Horse Meat",
+  "Beef/Cattle Meat"
+ ],
+ "Chicken and other poultry": [
+  "Non-purebred Chicken Meat",
+  "Free-Range Chicken Meat",
+  "Broiler Chicken Meat",
+  "Layer Chicken Meat",
+  "Duck Meat"
+ ],
+ "Eggs": [
+  "Poultry Egg from Non-Purebred Chicken",
+  "Poultry Egg from Free-Range Chicken",
+  "Poultry Egg from Layer Chicken",
+  "Poultry Egg from Duck"
+ ],
+ "Fish and shellfish": [
+  "Milkfish",
+  "Gourami fish",
+  "Other fish",
+  "Common carp",
+  "Snapper",
+  "Grouper",
+  "Catfish",
+  "Parrot fish",
+  "Pangas Catfish",
+  "Shrimp",
+  "Skipjack tuna",
+  "Other marine captured fisheries",
+  "Mackerel",
+  "Tuna",
+  "Lobster",
+  "Freshwater captured fisheries: fish",
+  "Freshwater captured fisheries: other",
+  "Freshwater captured fisheries: shrimp"
+ ],
+ "Fruits": [
+  "Avocado",
+  "Grape",
+  "Apple",
+  "Starfruit",
+  "Muskmelon",
+  "Dragon Fruit",
+  "Duku/Langsat/Kokosan",
+  "Durian",
+  "Water Apple",
+  "Guava",
+  "Pomelo",
+  "Lemon",
+  "Siam/Tangerine Orange",
+  "Longan",
+  "Mango",
+  "Mangosteen",
+  "Passion Fruit",
+  "Melinjo",
+  "Melon",
+  "Jackfruit",
+  "Pineapple",
+  "Papaya",
+  "Banana",
+  "Rambutan",
+  "Snakefruit",
+  "Sapodilla",
+  "Watermelon",
+  "Soursop",
+  "Strawberry",
+  "Breadfruit"
+ ],
+ "Legumes": [
+  "Jengkol",
+  "Red Kidney Bean",
+  "Stink Bean",
+  "Soybean"
+ ],
+ "Milk or equivalents": [
+  "Milk"
+ ],
+ "Palm and coconut oil": [
+  "Coconut"
+ ],
+ "Tubers and starchy roots": [
+  "Potato"
+ ],
+ "Vegetables": [
+  "Spring Onion",
+  "Shallot",
+  "Garlic",
+  "Spinach",
+  "Snap Bean",
+  "Large Red Chili",
+  "Large Red Chili / TW Variety",
+  "Curly Red Chili",
+  "Bird's Eye Chili",
+  "Mushroom",
+  "Other Mushroom",
+  "Straw Mushroom",
+  "Oyster Mushroom",
+  "Long Bean",
+  "Water Spinach",
+  "Cauliflower",
+  "Cucumber",
+  "Cabbage",
+  "Chayote",
+  "Radish",
+  "Bell Pepper",
+  "Chinese Cabbage",
+  "Eggplant",
+  "Tomato",
+  "Carrot",
+  "Seaweed"
+ ]
+}
