@@ -1,13 +1,13 @@
 {
   "year": 2025,
   "expenditure_period": "month",
-  "fx_idr_per_usd": 16000,
+  "fx_idr_per_usd": 16478,
   "source": "BPS 2025; exchange rate: Bank Indonesia annual average",
   "centres": [
-    { "key": "Jakarta",        "population": 10700000, "food_expenditure_usd": 95.4 },
-    { "key": "Bandung–Cimahi", "population": 3200000,  "food_expenditure_usd": 70.1 },
-    { "key": "Semarang",       "population": 1700000,  "food_expenditure_usd": 68.0 },
-    { "key": "Surabaya",       "population": 3000000,  "food_expenditure_usd": 80.2 },
-    { "key": "Malang–Batu",    "population": 1100000,  "food_expenditure_usd": 60.5 }
+    { "key": "Jakarta",        "population": 10700000, "food_expenditure_usd": 70.16 },
+    { "key": "Bandung–Cimahi", "population": 3200000,  "food_expenditure_usd": 56.19 },
+    { "key": "Semarang",       "population": 1722400,  "food_expenditure_usd": 56.45 },
+    { "key": "Surabaya",       "population": 2931611,  "food_expenditure_usd": 69.54 },
+    { "key": "Malang–Batu",    "population": 1104993,  "food_expenditure_usd": 48.88 }
   ]
 }
